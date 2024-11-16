@@ -1,1 +1,1 @@
-hello sideabar
+hello sidebar
